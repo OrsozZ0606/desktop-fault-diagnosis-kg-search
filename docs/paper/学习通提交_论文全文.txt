@@ -460,4 +460,4 @@ D-S 折扣 + Yager（v3） | 20% 翻转率下选择性准确率 83.3%→96.0%、
 [28] Khosla P, Teterwak P, Wang C, et al. Supervised contrastive learning[C]//Advances in Neural Information Processing Systems 33 (NeurIPS 2020). 2020: 18661-18673.
 [29] DeepSeek. DeepSeek API documentation[EB/OL]. [2026-11-10]. https://api-docs.deepseek.com/.
 
-项目源代码与复现说明：https://github.com/【GitHub用户名】/desktop-fault-diagnosis-kg-search
+项目源代码与复现说明：https://gitee.com/chen-junzuo/ai
