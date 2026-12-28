@@ -1,0 +1,82 @@
+{
+  "evaluated_nodes": 72,
+  "query_compatible_nodes": 8,
+  "query_incompatible_nodes": 64,
+  "legal_true_on_incompatible_prefix": 64,
+  "legal_false_on_compatible_prefix": 0,
+  "examples": [
+    {
+      "question_id": "R212-h2",
+      "path": [
+        "R26:enter:E1"
+      ],
+      "query_prefix_valid": false,
+      "model_legal": true,
+      "model_score": 0.6,
+      "reasons": [
+        "类别不匹配"
+      ],
+      "explanations": [
+        {
+          "edge_id": "R26:enter:E1",
+          "text": "该边将已满足的观测E1、E2、E54作为规则R26的触发条件，语义上属于规则支持关系，与required_relations中的supports_rule一致；但当前路径仅有一条进入规则边，尚未出现concludes边，对推导结论的贡献有限，继续搜索价值中等。"
+        }
+      ]
+    },
+    {
+      "question_id": "R41-h2",
+      "path": [
+        "R79:enter:E1"
+      ],
+      "query_prefix_valid": false,
+      "model_legal": true,
+      "model_score": 0.7,
+      "reasons": [
+        "类别不匹配"
+      ],
+      "explanations": [
+        {
+          "edge_id": "R79:enter:E1",
+          "text": "该边以整机诊断事实E1为输入，经supports_rule指向具体规则R79，观测中E1及所需E170/E176/E177/E178均为真，条件满足，语义上可作为推导结论的合法规则支撑；但仅单条规则支撑，对“CPU主板与硬件兼容”结论的覆盖有限，继续搜索价值中等。"
+        }
+      ]
+    },
+    {
+      "question_id": "R170-h2",
+      "path": [
+        "R36:enter:E1"
+      ],
+      "query_prefix_valid": false,
+      "model_legal": true,
+      "model_score": 0.55,
+      "reasons": [
+        "类别不匹配"
+      ],
+      "explanations": [
+        {
+          "edge_id": "R36:enter:E1",
+          "text": "该边以已观测的E1为入口，指向性能卡顿与资源瓶颈相关的规则R36，关系类型supports_rule符合目标所需关系，且所需条件E1/E67/E69/E71均在观测中为真，语义合法；但仅凭单条规则入口尚不足以直接推出结论，继续搜索价值中等。"
+        }
+      ]
+    },
+    {
+      "question_id": "R144-h2",
+      "path": [
+        "R42:enter:E1"
+      ],
+      "query_prefix_valid": false,
+      "model_legal": true,
+      "model_score": 0.55,
+      "reasons": [
+        "类别不匹配"
+      ],
+      "explanations": [
+        {
+          "edge_id": "R42:enter:E1",
+          "text": "该边以整机诊断案例E1支撑规则R42，所需条件E1、E86、E87为真且E88为假，条件全部满足，语义合法；但该规则针对CPU与BIOS，与“散热风扇与热节流”主题关联较弱，继续搜索价值有限。"
+        }
+      ]
+    }
+  ],
+  "notice": "比较模型 legal 与程序的查询前缀约束。模型可能将 legal 理解为图边本身合法，因此这些不一致不能直接当作自然语言幻觉率；最终答案仍由图谱约束核验。"
+}

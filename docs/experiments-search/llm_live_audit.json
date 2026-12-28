@@ -1,0 +1,2450 @@
+[
+  {
+    "request_sha256": "a1170d08a62b15914450c72a77029b3d2cf4694bfe136262a28ea967815252d7",
+    "question_id": "R212-h2",
+    "path": [
+      "R26:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R26:enter:E1",
+          "text": "该边将已满足的观测E1、E2、E54作为规则R26的触发条件，语义上属于规则支持关系，与required_relations中的supports_rule一致；但当前路径仅有一条进入规则边，尚未出现concludes边，对推导结论的贡献有限，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 717,
+      "completion_tokens": 98,
+      "total_tokens": 815,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 717
+    },
+    "elapsed_ms": 1432.385
+  },
+  {
+    "request_sha256": "464a787fedf3b17cc9ab0224130085371e6c6947ea0e6c354a93cbf5f8c00e3f",
+    "question_id": "R212-h2",
+    "path": [
+      "R87:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R87:enter:E1",
+          "text": "该边以整机诊断事实支持显卡超频不稳定规则，语义上属于规则支撑关系，但主题为显卡超频，与查询目标“扬声器耳机麦克风与音频”的音频类别关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 713,
+      "completion_tokens": 81,
+      "total_tokens": 794,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 329
+    },
+    "elapsed_ms": 1422.141
+  },
+  {
+    "request_sha256": "99812ad8910aca629dd07e027b5ac57c9d468b6bd7e930b20ad9e6b0a4d13a35",
+    "question_id": "R212-h2",
+    "path": [
+      "R89:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R89:enter:E1",
+          "text": "该边以已满足的观测E1、E170、E202为前提，将整机诊断案例接入显卡代码43规则，语义合法；但当前路径仅一条支持规则边，尚未出现concludes边，且规则主题为显卡代码43，与问题中扬声器耳机麦克风音频的关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 712,
+      "completion_tokens": 102,
+      "total_tokens": 814,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 328
+    },
+    "elapsed_ms": 1433.832
+  },
+  {
+    "request_sha256": "42b639c77f860bf0c2d57dd06e52007dd0215531276cc5181ec79a0d94199459",
+    "question_id": "R212-h2",
+    "path": [
+      "R96:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R96:enter:E1",
+          "text": "该边以E1为条件支撑R96规则，但R96针对SATA端口禁用，与问题主题“扬声器耳机麦克风与音频”无直接语义关联；虽条件满足且路径合法，但对推导音频类结论的继续搜索价值较低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 712,
+      "completion_tokens": 86,
+      "total_tokens": 798,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 328
+    },
+    "elapsed_ms": 1637.912
+  },
+  {
+    "request_sha256": "e4dbb9b1e00fcf93d1c58353f4ea8683d44f006befab95cda3e9c1ba7f62706c",
+    "question_id": "R41-h2",
+    "path": [
+      "R41:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.72,
+      "explanations": [
+        {
+          "edge_id": "R41:enter:E1",
+          "text": "观测E1为真且E84为真、E85为假，满足该边全部前置条件，语义上支持“CPU不受主板支持”规则，与目标关系supports_rule一致，可作为推导兼容性结论的合法起点。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 769,
+      "completion_tokens": 82,
+      "total_tokens": 851,
+      "prompt_tokens_details": {
+        "cached_tokens": 635
+      },
+      "prompt_cache_hit_tokens": 635,
+      "prompt_cache_miss_tokens": 134
+    },
+    "elapsed_ms": 1518.182
+  },
+  {
+    "request_sha256": "8e4223bc69d0146f52c613ea7f5e2c02062866e715ac70ef083ef65f62f1f1a3",
+    "question_id": "R41-h2",
+    "path": [
+      "R45:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.82,
+      "explanations": [
+        {
+          "edge_id": "R45:enter:E1",
+          "text": "观测E1为真且E91、E93均满足，该边将整机诊断案例接入CPU装配异常规则，语义合法且对推导兼容性结论有直接支撑价值。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 768,
+      "completion_tokens": 70,
+      "total_tokens": 838,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 256
+    },
+    "elapsed_ms": 1284.794
+  },
+  {
+    "request_sha256": "23fb23da29faf6c2130c4c14c8d7f2edc41b93f87abfa0d8b85a7e973ec84974",
+    "question_id": "R41-h2",
+    "path": [
+      "R79:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.7,
+      "explanations": [
+        {
+          "edge_id": "R79:enter:E1",
+          "text": "该边以整机诊断事实E1为输入，经supports_rule指向具体规则R79，观测中E1及所需E170/E176/E177/E178均为真，条件满足，语义上可作为推导结论的合法规则支撑；但仅单条规则支撑，对“CPU主板与硬件兼容”结论的覆盖有限，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 784,
+      "completion_tokens": 108,
+      "total_tokens": 892,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 144
+    },
+    "elapsed_ms": 2088.91
+  },
+  {
+    "request_sha256": "eef079317b1a982fc109181584f54edf086ab4a0e7e75f8f610d76e5d5f50c7f",
+    "question_id": "R41-h2",
+    "path": [
+      "R91:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R91:enter:E1",
+          "text": "该边从整机诊断案例指向显卡高温降频规则，与CPU主板硬件兼容主题关联较弱；虽条件满足且已审核，但对推导兼容性结论的支撑价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 777,
+      "completion_tokens": 70,
+      "total_tokens": 847,
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 137
+    },
+    "elapsed_ms": 1255.479
+  },
+  {
+    "request_sha256": "c0255fd771b8c4396d8d8ead53c58b4517e3f6687cb5b0b7a44daad73a937537",
+    "question_id": "R170-h2",
+    "path": [
+      "R36:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R36:enter:E1",
+          "text": "该边以已观测的E1为入口，指向性能卡顿与资源瓶颈相关的规则R36，关系类型supports_rule符合目标所需关系，且所需条件E1/E67/E69/E71均在观测中为真，语义合法；但仅凭单条规则入口尚不足以直接推出结论，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 793,
+      "completion_tokens": 102,
+      "total_tokens": 895,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 793
+    },
+    "elapsed_ms": 1463.062
+  },
+  {
+    "request_sha256": "0203d96a256ba00fa32e218474977b3498ef6a97d406d37169c3d64892e1fce5",
+    "question_id": "R170-h2",
+    "path": [
+      "R38:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R38:enter:E1",
+          "text": "该边将整机诊断案例E1与规则R38（最小系统仍失败）关联，属于supports_rule关系，语义合法；但仅凭此边尚不能直接推出性能卡顿与资源瓶颈的结论，需后续concludes边衔接，故继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 796,
+      "completion_tokens": 92,
+      "total_tokens": 888,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 284
+    },
+    "elapsed_ms": 1616.164
+  },
+  {
+    "request_sha256": "f996379e0b4dc5e76d87427e194a6fb04c85d5f7a22206abc08551d79bd559ce",
+    "question_id": "R170-h2",
+    "path": [
+      "R72:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R72:enter:E1",
+          "text": "该边将整机诊断案例接入显示器自检规则，属于性能卡顿与资源瓶颈主题下的合法支持关系；但仅提供显示器自检这一局部规则入口，与目标结论所需的supports_rule和concludes链尚缺后续推导，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 791,
+      "completion_tokens": 89,
+      "total_tokens": 880,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 279
+    },
+    "elapsed_ms": 1387.818
+  },
+  {
+    "request_sha256": "4b6a2c4555255393c659f22fba376736970b3c808708e5c60ba20315d227edae",
+    "question_id": "R170-h2",
+    "path": [
+      "R79:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R79:enter:E1",
+          "text": "该边将整机诊断案例E1与规则R79（登录后黑屏有光标）关联，属于supports_rule关系，语义合法；但R79描述的是登录后黑屏有光标现象，与问题关注的“性能卡顿与资源瓶颈”主题关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 798,
+      "completion_tokens": 96,
+      "total_tokens": 894,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 286
+    },
+    "elapsed_ms": 1736.195
+  },
+  {
+    "request_sha256": "2162e2265c386f2bec7d28dc8d7d6517b402b464794ffa8ef6db67f91bb9d152",
+    "question_id": "R144-h2",
+    "path": [
+      "R42:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R42:enter:E1",
+          "text": "该边以整机诊断案例E1支撑规则R42，所需条件E1、E86、E87为真且E88为假，条件全部满足，语义合法；但该规则针对CPU与BIOS，与“散热风扇与热节流”主题关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 96,
+      "total_tokens": 899,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 803
+    },
+    "elapsed_ms": 1210.397
+  },
+  {
+    "request_sha256": "8e263f19d94fde02de716d9d0bc844a8cf13e41b22ff5ddaa29c1f1cf4ab1259",
+    "question_id": "R144-h2",
+    "path": [
+      "R61:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R61:enter:E1",
+          "text": "该边将整机诊断案例连接到内存条迁移规则，属于支持规则关系，语义合法；但规则主题为内存故障，与查询主题“散热风扇与热节流”无直接关联，对推出散热相关结论的搜索价值较低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 83,
+      "total_tokens": 886,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 291
+    },
+    "elapsed_ms": 1419.891
+  },
+  {
+    "request_sha256": "c15659108c4a09e10ff99b865952a312fd4de3a7866a31900aed068ded9d816a",
+    "question_id": "R144-h2",
+    "path": [
+      "R69:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R69:enter:E1",
+          "text": "该边以已满足的E1及E150-E152观测将整机诊断案例接入R69规则，属于合法的supports_rule支撑关系；但仅建立规则入口，尚未直接给出与散热风扇和热节流相关的结论，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 87,
+      "total_tokens": 890,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 291
+    },
+    "elapsed_ms": 1461.769
+  },
+  {
+    "request_sha256": "f4b71f7105651caa1d996418077df6797df5271cc3fc5bdb56928d17e7e83a82",
+    "question_id": "R144-h2",
+    "path": [
+      "R92:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.72,
+      "explanations": [
+        {
+          "edge_id": "R92:enter:E1",
+          "text": "该边以已确认的整机诊断案例E1支撑规则R92，属于supports_rule合法语义；所需条件E1、E209、E210、E211均满足，且与“散热风扇与热节流”主题相关，具备继续搜索价值，但仅单边且尚未到达concludes结论，故评分中等偏高。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 806,
+      "completion_tokens": 105,
+      "total_tokens": 911,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 294
+    },
+    "elapsed_ms": 1823.406
+  },
+  {
+    "request_sha256": "a3ce24d5345cf40136dd8c9268a0767c34c62899aec530b5c782dffd1e40caad",
+    "question_id": "R213-h2",
+    "path": [
+      "R32:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R32:enter:E1",
+          "text": "该边将台式计算机整机诊断案例连接到CPU类机型诊断码规则，属于supports_rule关系，语义合法；但当前问题聚焦扬声器耳机麦克风与音频，该路径指向CPU诊断，与音频结论的继续搜索价值较低，故评分偏低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 719,
+      "completion_tokens": 88,
+      "total_tokens": 807,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 719
+    },
+    "elapsed_ms": 1101.525
+  },
+  {
+    "request_sha256": "43addbe379ecd16d4d94db8dfc61160ada5fb72f0e0a85c9450f324de1d4d2d0",
+    "question_id": "R213-h2",
+    "path": [
+      "R45:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R45:enter:E1",
+          "text": "该边以E1为条件支撑R45规则，E1在观测与当前事实中均为真，条件满足；但路径仅一条支撑边，尚未到达concludes结论，且主题为台式机CPU装配，与扬声器耳机麦克风音频的关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 711,
+      "completion_tokens": 93,
+      "total_tokens": 804,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 327
+    },
+    "elapsed_ms": 1227.644
+  },
+  {
+    "request_sha256": "1290b249f042305a69fb0a8f434338b0ace11f129d809843332e82b742b28625",
+    "question_id": "R213-h2",
+    "path": [
+      "R71:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R71:enter:E1",
+          "text": "该边以E1为条件，将整机诊断案例接入转接器链路异常规则，属于supports_rule的合法实例；但路径仅一条边，尚未到达concludes结论，且主题为台式机整机诊断，与扬声器耳机麦克风音频的关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 97,
+      "total_tokens": 811,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 330
+    },
+    "elapsed_ms": 1593.234
+  },
+  {
+    "request_sha256": "1873d31591e6d5c7e96a0faa061d8c8a0ec12dfbdafb24db8a74b38bcf2975bf",
+    "question_id": "R213-h2",
+    "path": [
+      "R77:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R77:enter:E1",
+          "text": "该边以已满足的观测E1、E146、E170、E171、E172为前提，将台式计算机整机诊断案例与规则R77关联，语义合法；但当前路径仅建立规则支持关系，尚未经concludes边导出结论，对目标结论的搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 94,
+      "total_tokens": 820,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 342
+    },
+    "elapsed_ms": 1472.834
+  },
+  {
+    "request_sha256": "c70936596c58b720417c1e409199d4c84613984d159d3dc6b72a35b66ee49271",
+    "question_id": "R42-h2",
+    "path": [
+      "R42:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.82,
+      "explanations": [
+        {
+          "edge_id": "R42:enter:E1",
+          "text": "该边以整机诊断事实E1作为规则R42的触发依据，关系为supports_rule，语义合法；所需条件E1/E86/E87为真、E88为假，与观测一致，且该规则与CPU主板硬件兼容主题相关，具备继续搜索价值。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 693,
+      "completion_tokens": 93,
+      "total_tokens": 786,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 693
+    },
+    "elapsed_ms": 1440.29
+  },
+  {
+    "request_sha256": "8d8b908b81759d231f263074abcd3ea44def21ebe51e762cf7c6c1c09181839e",
+    "question_id": "R42-h2",
+    "path": [
+      "R94:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R94:enter:E1",
+          "text": "该边以已观测事实E1为条件，且E212、E214为假，满足规则前提，语义合法；但仅支持SATA供电未接稳这一具体规则，与CPU主板硬件兼容的结论关联较弱，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 687,
+      "completion_tokens": 85,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 303
+    },
+    "elapsed_ms": 1432.145
+  },
+  {
+    "request_sha256": "e101b184eb2fae301aa82549fd656fdf66e854e7ad823d348dc83a00a866a37c",
+    "question_id": "R42-h2",
+    "path": [
+      "R109:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R109:enter:E1",
+          "text": "该边从整机诊断事实指向异常机械噪声保护规则，属于supports_rule关系，语义合法；但当前问题聚焦CPU主板与硬件兼容，该规则涉及机械噪声与数据保护，与目标结论关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 688,
+      "completion_tokens": 84,
+      "total_tokens": 772,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 304
+    },
+    "elapsed_ms": 1635.036
+  },
+  {
+    "request_sha256": "3267f55bc7b5055bb3ab5241f6174c063657d936bf57c2ac52e43fac6cd282ae",
+    "question_id": "R42-h2",
+    "path": [
+      "R125:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R125:enter:E1",
+          "text": "该边以已满足的观测E1、E170、E278、E279、E280为前提，将整机诊断案例连接到启动修复规则，语义上属于规则支持关系，合法且与CPU主板硬件兼容的结论推导有间接关联，但仅提供启动修复层面的支持，对兼容性结论的直接贡献有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 697,
+      "completion_tokens": 100,
+      "total_tokens": 797,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 313
+    },
+    "elapsed_ms": 1538.579
+  },
+  {
+    "request_sha256": "77f26bdb5b29da4ce458f8c9d558ce625b9865bb93fac71b5bc1aee7130c6c24",
+    "question_id": "R212-h3",
+    "path": [
+      "R26:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R26:enter:E1",
+          "text": "该边以已满足的观测E1、E2、E54为前提，将整机诊断案例关联到待机供电但按键无响应的规则，语义合法；但仅覆盖supports_rule，尚未体现concludes与has_check，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 722,
+      "completion_tokens": 88,
+      "total_tokens": 810,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 722
+    },
+    "elapsed_ms": 1712.993
+  },
+  {
+    "request_sha256": "24b54a5dcbdb95587d7b2453e422a1fac1893fff1c7f73dc0dfa0161f1e2ec4c",
+    "question_id": "R212-h3",
+    "path": [
+      "R87:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R87:enter:E1",
+          "text": "该边以E1为条件支撑规则R87，但R87主题为显卡超频不稳定，与问题关注的扬声器耳机麦克风音频类别AUD语义关联弱；虽条件满足且已复核，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 718,
+      "completion_tokens": 80,
+      "total_tokens": 798,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 334
+    },
+    "elapsed_ms": 1533.261
+  },
+  {
+    "request_sha256": "ce41348ceb15c0aefa65c378c0cf898fdae099384edf4c050e83a7c058f040a4",
+    "question_id": "R212-h3",
+    "path": [
+      "R89:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R89:enter:E1",
+          "text": "该边以已满足的观测E1、E170、E202为条件，将整机诊断案例关联到显卡代码43规则，符合supports_rule语义；但路径仅含此一条边，尚未体现concludes或has_check关系，对目标复核步骤的指向性有限，故给中等偏上分。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 717,
+      "completion_tokens": 100,
+      "total_tokens": 817,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 333
+    },
+    "elapsed_ms": 1553.21
+  },
+  {
+    "request_sha256": "86084d0e2cf29378c9226e501dd331cea61d8564fe24554fb20d321f4c92ffad",
+    "question_id": "R212-h3",
+    "path": [
+      "R96:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R96:enter:E1",
+          "text": "该边以E1为条件支撑R96规则，E1在观测与当前事实中均为真，且E212为假、E217为真，条件满足，语义合法；但路径仅含一条supports_rule边，缺少concludes与has_check关系，无法直接导向复核步骤，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 717,
+      "completion_tokens": 100,
+      "total_tokens": 817,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 333
+    },
+    "elapsed_ms": 1386.146
+  },
+  {
+    "request_sha256": "925c7739f8bfe99f0001e59fe0b112885912d783475187c7ec02f52817250149",
+    "question_id": "R41-h3",
+    "path": [
+      "R41:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R41:enter:E1",
+          "text": "该边以已确认的整机诊断事实E1支撑“CPU不受主板支持”规则，符合supports_rule语义；但路径仅含此一条规则支撑边，尚未出现concludes或has_check边，对目标复核步骤的指向性有限，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 774,
+      "completion_tokens": 91,
+      "total_tokens": 865,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 774
+    },
+    "elapsed_ms": 1643.399
+  },
+  {
+    "request_sha256": "4b6eecf84daf18690da18b393d63401da1e87141af6ca84adde45efbbabc4a2b",
+    "question_id": "R41-h3",
+    "path": [
+      "R45:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R45:enter:E1",
+          "text": "该边以已观测事实E1为条件，经supports_rule指向CPU装配异常规则，条件E1/E91/E93均满足，语义合法；但仅一条规则入口边，尚未触及concludes或has_check，对定位复核步骤的推进价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 773,
+      "completion_tokens": 89,
+      "total_tokens": 862,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 261
+    },
+    "elapsed_ms": 1122.83
+  },
+  {
+    "request_sha256": "6baaa62eeae8a7ec84d49d0440df24a4d3a51a43f834c39b9a4e3cc335adeb6f",
+    "question_id": "R41-h3",
+    "path": [
+      "R79:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R79:enter:E1",
+          "text": "该边以已观测为真的E1作为前提，通过supports_rule关系指向规则R79，语义合法；但仅覆盖所需关系之一，且未直接涉及CPU主板与硬件兼容的复核步骤，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 81,
+      "total_tokens": 870,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 277
+    },
+    "elapsed_ms": 1229.386
+  },
+  {
+    "request_sha256": "10277a9dd2a0fabfd138a881bb2f882a2d847c4b8f91c605aa233127229cec03",
+    "question_id": "R41-h3",
+    "path": [
+      "R91:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R91:enter:E1",
+          "text": "该边以整机诊断事实支撑显卡高温降频规则，与CPU主板硬件兼容的复核目标关联较弱；虽条件满足且已复核，但仅提供外围诊断入口，对定位兼容性复核步骤的继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 782,
+      "completion_tokens": 81,
+      "total_tokens": 863,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 270
+    },
+    "elapsed_ms": 1581.749
+  },
+  {
+    "request_sha256": "bd9d24b00a3eb2d8cced951fec2851ae159b6a0e69ed52f8198e0681499d9c78",
+    "question_id": "R170-h3",
+    "path": [
+      "R36:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R36:enter:E1",
+          "text": "该边以已观测的E1为起点，通过supports_rule关系指向性能卡顿与资源瓶颈相关的规则节点R36，语义上符合从观测到规则支撑的推理方向；但路径仅覆盖supports_rule，尚未体现concludes或has_check，对目标复核步骤的推进有限，故给予中等偏下分数。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 798,
+      "completion_tokens": 104,
+      "total_tokens": 902,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 798
+    },
+    "elapsed_ms": 1279.697
+  },
+  {
+    "request_sha256": "4db771d6bbdda9c0a6657d913772149fbb1caecb5bea7bfb7337ef652fa0ea2d",
+    "question_id": "R170-h3",
+    "path": [
+      "R38:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R38:enter:E1",
+          "text": "该边将整机诊断案例与最小系统仍失败规则关联，属于 supports_rule 关系，语义合法；观测 E1 及所需 E74-E77 均满足，路径可继续用于推导性能卡顿的复核步骤，但仅单边支撑，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 801,
+      "completion_tokens": 92,
+      "total_tokens": 893,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 289
+    },
+    "elapsed_ms": 1651.327
+  },
+  {
+    "request_sha256": "a39851b781bad85c31e6d0886dd10d61055a52f331140ced55a1ca93b3ef2801",
+    "question_id": "R170-h3",
+    "path": [
+      "R72:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R72:enter:E1",
+          "text": "该边将整机诊断案例连接到显示器自检规则，属于supports_rule关系，语义合法；但显示器自检与“性能卡顿与资源瓶颈”主题关联较弱，对目标复核步骤的指向性有限，继续搜索价值偏低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 796,
+      "completion_tokens": 84,
+      "total_tokens": 880,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 284
+    },
+    "elapsed_ms": 1480.931
+  },
+  {
+    "request_sha256": "3fdd5ff574659defc009f9f8e7a362ef5abc299180abd4e0d1ef343b689fc2db",
+    "question_id": "R170-h3",
+    "path": [
+      "R79:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R79:enter:E1",
+          "text": "该边以整机诊断事实支撑登录后黑屏有光标规则，属于supports_rule，语义合法；但问题聚焦性能卡顿与资源瓶颈，而该规则指向黑屏光标显示故障，与性能瓶颈主题关联弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 87,
+      "total_tokens": 890,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 291
+    },
+    "elapsed_ms": 1832.122
+  },
+  {
+    "request_sha256": "118c46346ed3b3f1952565ed3706313985f2e28450112ba26905af8eb7a8672a",
+    "question_id": "R144-h3",
+    "path": [
+      "R42:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R42:enter:E1",
+          "text": "该边以整机诊断事实E1支撑R42规则，且所需条件E1/E86/E87为真、E88为假，条件满足；但仅一条supports_rule边，未涉及concludes或has_check，对目标复核步骤的指向性有限，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 95,
+      "total_tokens": 903,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 808
+    },
+    "elapsed_ms": 1725.165
+  },
+  {
+    "request_sha256": "1098558a3d18174e374cd10c983533b0809aaed3253b1962d6d4250d62f2be1d",
+    "question_id": "R144-h3",
+    "path": [
+      "R61:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R61:enter:E1",
+          "text": "该边以整机诊断案例E1支撑规则R61，属于supports_rule关系，语义合法；但规则R61关于内存条迁移，与问题主题“散热风扇与热节流”关联较弱，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 82,
+      "total_tokens": 890,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 296
+    },
+    "elapsed_ms": 1300.794
+  },
+  {
+    "request_sha256": "013af5b8fcbacc9a028dec0508f45c18944adbf5e71f7c3c13b1c2b1e04db068",
+    "question_id": "R144-h3",
+    "path": [
+      "R69:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R69:enter:E1",
+          "text": "该边以整机诊断事实E1支撑规则R69，但R69指向显示线接错输出，与问题主题“散热风扇与热节流”及所需复核步骤关系薄弱；虽条件满足且已复核，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 84,
+      "total_tokens": 892,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 296
+    },
+    "elapsed_ms": 1371.886
+  },
+  {
+    "request_sha256": "2c989f88118bda10935382bf66004e55f81be2ffe7a1b684573aaa5cc8b8886a",
+    "question_id": "R144-h3",
+    "path": [
+      "R92:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R92:enter:E1",
+          "text": "该边以整机诊断案例支撑低负载风扇停转边界规则，与散热风扇及热节流主题相关；所需观测E1、E209、E210、E211均满足，语义合法。但仅建立案例到规则的支撑关系，尚未直接连到复核步骤，对回答目标贡献有限，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 811,
+      "completion_tokens": 102,
+      "total_tokens": 913,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 299
+    },
+    "elapsed_ms": 1816.32
+  },
+  {
+    "request_sha256": "517ce6ebb9307d33304ca89dba12013be23df8c73e3a91c905709345b5b510cb",
+    "question_id": "R213-h3",
+    "path": [
+      "R32:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R32:enter:E1",
+          "text": "该边以E1为条件，E1在观测与当前事实中均为真，且E8为假不构成阻断，条件满足；关系supports_rule与问题所需关系一致，路径语义合法，但仅覆盖supports_rule，尚未触及concludes与has_check，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 97,
+      "total_tokens": 821,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 724
+    },
+    "elapsed_ms": 1651.016
+  },
+  {
+    "request_sha256": "af0f97531af688cfd922f9ec812c377eaa81a8c8d60264ea402207b728c271f5",
+    "question_id": "R213-h3",
+    "path": [
+      "R45:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R45:enter:E1",
+          "text": "该边以E1为支撑事实指向CPU装配异常规则，E1在观测与当前事实中均为真，且E91、E93条件满足，语义合法；但路径仅覆盖supports_rule，尚未触及concludes与has_check，对目标复核步骤的推进有限，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 716,
+      "completion_tokens": 97,
+      "total_tokens": 813,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 332
+    },
+    "elapsed_ms": 1600.88
+  },
+  {
+    "request_sha256": "6e43bb8afddeaec65510f1ec38e658c84a44a48183b47faaef3089e9b28c0f0a",
+    "question_id": "R213-h3",
+    "path": [
+      "R71:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R71:enter:E1",
+          "text": "该边以已为真的E1作为支持规则R71的入口条件，且E156、E157均满足，语义合法；但仅一条supports_rule边，尚未触及concludes或has_check，对目标复核步骤的推进价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 719,
+      "completion_tokens": 85,
+      "total_tokens": 804,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 335
+    },
+    "elapsed_ms": 1398.434
+  },
+  {
+    "request_sha256": "ec75fc3c8e565b31b5d49414014cca6076fedd6fb81454c7271ce29d38442f56",
+    "question_id": "R213-h3",
+    "path": [
+      "R77:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R77:enter:E1",
+          "text": "该边以已为真的E1作为前提，通过supports_rule指向规则R77，符合所需关系类型；但路径仅覆盖supports_rule，尚未触及concludes与has_check，对回答复核步骤的推进有限，故给中等偏上分。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 731,
+      "completion_tokens": 88,
+      "total_tokens": 819,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 347
+    },
+    "elapsed_ms": 1535.923
+  },
+  {
+    "request_sha256": "7d293634eef0222196f49c0d795dba0dc1a386da17a0b292884cbf48a9117a73",
+    "question_id": "R42-h3",
+    "path": [
+      "R42:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R42:enter:E1",
+          "text": "该边以已确认的整机诊断事实E1支撑CPU需较新BIOS规则，符合supports_rule语义；但仅一条入边，尚未体现concludes或has_check关系，对定位复核步骤的推进价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 698,
+      "completion_tokens": 82,
+      "total_tokens": 780,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 698
+    },
+    "elapsed_ms": 1308.592
+  },
+  {
+    "request_sha256": "a61302b2a7137a27b510ad314a8364836e9fa7d877fcf59085e0c77bdfa71387",
+    "question_id": "R42-h3",
+    "path": [
+      "R94:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R94:enter:E1",
+          "text": "该边以已观测为真的E1作为支持规则的前提，且所需条件E1为真、E212/E214为假但未阻断，语义合法；但仅一条支持规则边，尚未触及concludes或has_check，对定位复核步骤的推进价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 692,
+      "completion_tokens": 89,
+      "total_tokens": 781,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 308
+    },
+    "elapsed_ms": 1571.236
+  },
+  {
+    "request_sha256": "dbed8d740ff6b065f25e7716b7dac9cc5c37a46e7818d388b575bd18e4f75fdb",
+    "question_id": "R42-h3",
+    "path": [
+      "R109:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R109:enter:E1",
+          "text": "该边将整机诊断事实连接到异常机械噪声保护规则，语义上属于支持规则，但规则主题是机械噪声与数据保护，与CPU主板硬件兼容的复核步骤关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 693,
+      "completion_tokens": 76,
+      "total_tokens": 769,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 309
+    },
+    "elapsed_ms": 1607.611
+  },
+  {
+    "request_sha256": "0ef4acf8dcd1bc422584b36f3956e3c146903d4e551c401ce9f59807abbe6706",
+    "question_id": "R42-h3",
+    "path": [
+      "R125:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R125:enter:E1",
+          "text": "该边以E1为条件支撑R125启动修复成功，与问题中CPU主板硬件兼容的复核步骤主题相关但非直接对应；所需条件E1、E170、E278、E279、E280均满足，语义合法，具备一定继续搜索价值。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 702,
+      "completion_tokens": 89,
+      "total_tokens": 791,
+      "prompt_tokens_details": {
+        "cached_tokens": 384
+      },
+      "prompt_cache_hit_tokens": 384,
+      "prompt_cache_miss_tokens": 318
+    },
+    "elapsed_ms": 1650.722
+  },
+  {
+    "request_sha256": "6c8f649f03ffe772811e2719afa1bb86af6872eb6d256d183706ec6040514769",
+    "question_id": "R176-chain-h4",
+    "path": [
+      "R3:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R3:enter:E1",
+          "text": "该边将整机诊断案例接入自检后启动失败分诊规则，属于规则入口，语义合法；但当前路径仅一条入口边，尚未展开散热风扇与热节流的中间推导，也未进入性能卡顿与资源瓶颈的后续结论，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 774,
+      "completion_tokens": 90,
+      "total_tokens": 864,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 774
+    },
+    "elapsed_ms": 1541.179
+  },
+  {
+    "request_sha256": "07b56a337f94ba3aad4fce8818b14dfc06a37025b099815b949463581ac0f266",
+    "question_id": "R176-chain-h4",
+    "path": [
+      "R33:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R33:enter:E1",
+          "text": "当前事实E1为真，且该边所需条件E1、E63、E66均满足，作为诊断入口在语义上合法；但该边仅将整机诊断案例接入主板类机型诊断码规则，与问题要求的散热风扇/热节流中间结论及性能卡顿/资源瓶颈后续结论关联较弱，继续搜索价值中等偏低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 107,
+      "total_tokens": 879,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 260
+    },
+    "elapsed_ms": 1648.198
+  },
+  {
+    "request_sha256": "37f1035e9e0eb60e1157914c3e015479dd5a6fa385dd452f857fc375bac033b5",
+    "question_id": "R176-chain-h4",
+    "path": [
+      "R53:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R53:enter:E1",
+          "text": "该边从整机诊断案例指向内存未插稳规则，属于支持规则关系，语义上合法；但当前路径仅此一条边，未涉及散热风扇、热节流、性能卡顿或资源瓶颈，与问题要求的推导链关联很弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 771,
+      "completion_tokens": 91,
+      "total_tokens": 862,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 259
+    },
+    "elapsed_ms": 1209.435
+  },
+  {
+    "request_sha256": "b8d905319334dda2e10ae43b2ededc917425c2cc3e6e763f9d6c3a7af7646939",
+    "question_id": "R176-chain-h4",
+    "path": [
+      "R96:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R96:enter:E1",
+          "text": "该边以整机诊断事实E1作为规则R96的触发前提，E1在观测与当前事实中均为真，且E217为真、E212为假，条件满足；但该边指向SATA端口禁用规则，与问题要求的散热风扇/热节流及性能卡顿/资源瓶颈主题关联较弱，仅作为入口规则，继续搜索价值中等偏低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 770,
+      "completion_tokens": 113,
+      "total_tokens": 883,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 258
+    },
+    "elapsed_ms": 1640.809
+  },
+  {
+    "request_sha256": "11a952fabdd65092ac51e42e51675301edecabc03840eb67ddf3167a4ea5a577",
+    "question_id": "R212-h4",
+    "path": [
+      "R26:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R26:enter:E1",
+          "text": "该边以supports_rule连接整机诊断案例与待机供电规则，符合所需关系类型；观测E1、E2、E54均为真且条件满足，语义合法。但路径仅一条边，尚未触及concludes、has_check、cites_source等后续关系，对定位知识来源的推进有限，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 729,
+      "completion_tokens": 105,
+      "total_tokens": 834,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 729
+    },
+    "elapsed_ms": 1952.694
+  },
+  {
+    "request_sha256": "a24b5df4c8a6e3a7d2d3a3670260a53474eac2c86c1f11ff31dc77ab20fe0d72",
+    "question_id": "R212-h4",
+    "path": [
+      "R87:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R87:enter:E1",
+          "text": "该边以“台式计算机整机诊断”支持“显卡超频不稳定”规则，属于 supports_rule 关系，语义上合法；但当前问题聚焦“扬声器耳机麦克风与音频”的复核步骤知识来源，该边涉及显卡超频，与音频类别关联薄弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 725,
+      "completion_tokens": 97,
+      "total_tokens": 822,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 213
+    },
+    "elapsed_ms": 1590.052
+  },
+  {
+    "request_sha256": "c0e974449b328a55e74b71df0430b3239e2255e2f9fa8a4fc421db38268a76cd",
+    "question_id": "R212-h4",
+    "path": [
+      "R89:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R89:enter:E1",
+          "text": "该边以 supports_rule 连接案例与规则，符合 required_relations 中的 supports_rule；但问题目标为 source 类型，此边仅进入规则层，尚未触及 has_check 或 cites_source 等通向知识来源的关系，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 87,
+      "total_tokens": 811,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 212
+    },
+    "elapsed_ms": 1133.01
+  },
+  {
+    "request_sha256": "fa42c0b1b96660f3fa4b43b7da21e72222a12d0f2cdb2d74287d562563e85483",
+    "question_id": "R212-h4",
+    "path": [
+      "R96:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R96:enter:E1",
+          "text": "该边以supports_rule连接整机诊断案例与SATA端口禁用规则，属于所需关系链的起点，语义合法；但仅一条边尚未到达source类型，且E212为false使部分条件未满足，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 724,
+      "completion_tokens": 84,
+      "total_tokens": 808,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 212
+    },
+    "elapsed_ms": 1498.005
+  },
+  {
+    "request_sha256": "598ccf56454822f429d92af3cd62165839ecf1a88168857697c5e37edd233377",
+    "question_id": "R41-h4",
+    "path": [
+      "R41:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R41:enter:E1",
+          "text": "该边以已确认的整机诊断事实E1支撑CPU不受主板支持规则，符合supports_rule语义；但仅一条入边，尚未展开到复核步骤与知识来源，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 781,
+      "completion_tokens": 76,
+      "total_tokens": 857,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 781
+    },
+    "elapsed_ms": 1214.815
+  },
+  {
+    "request_sha256": "ff57b37bbdbdba236f6bbeacdbc3fc2ecee5c201782f17625ffa456cda33e43b",
+    "question_id": "R41-h4",
+    "path": [
+      "R45:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.72,
+      "explanations": [
+        {
+          "edge_id": "R45:enter:E1",
+          "text": "该边以已确认的整机诊断案例E1支撑CPU装配异常规则R45，符合supports_rule语义；所需E1、E91、E93均满足，路径合法且对定位复核步骤的知识来源有继续搜索价值。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 780,
+      "completion_tokens": 83,
+      "total_tokens": 863,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 268
+    },
+    "elapsed_ms": 1312.277
+  },
+  {
+    "request_sha256": "3272cdaa93a712f401c507fbfc4d0a48f41843858acea1a2741bce6c3dbeebb2",
+    "question_id": "R41-h4",
+    "path": [
+      "R79:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R79:enter:E1",
+          "text": "该边以 supports_rule 连接整机诊断案例与具体规则，符合 required_relations 中的 supports_rule；E1 及所需观测均为 true，路径语义合法。但该边仅提供规则支撑，未直接涉及复核步骤或知识来源，对目标 source 的推进价值有限，故评分中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 796,
+      "completion_tokens": 99,
+      "total_tokens": 895,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 284
+    },
+    "elapsed_ms": 1611.014
+  },
+  {
+    "request_sha256": "a479f0ceab6ef8abeeebcbc6015e335e40b6208a31ba38c46335ab0a1ce4d1cc",
+    "question_id": "R41-h4",
+    "path": [
+      "R91:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R91:enter:E1",
+          "text": "该边以整机诊断案例支撑显卡高温降频规则，与CPU主板硬件兼容的复核来源问题仅弱相关；虽满足E1/E206/E207/E208条件且已复核，但未直接涉及所需关系链，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 789,
+      "completion_tokens": 85,
+      "total_tokens": 874,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 277
+    },
+    "elapsed_ms": 1539.231
+  },
+  {
+    "request_sha256": "90e8f8b425f410d08d266f1211011fbe09d94343a1b59abd6fec380a9a2f7f8b",
+    "question_id": "R170-h4",
+    "path": [
+      "R36:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R36:enter:E1",
+          "text": "该边以整机诊断案例支撑存储设备阻塞自检规则，与性能卡顿/资源瓶颈主题相关，且所需观测E1、E67、E69、E71均已满足，语义合法；但仅一条边，尚未触及复核步骤或知识来源，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 805,
+      "completion_tokens": 93,
+      "total_tokens": 898,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 805
+    },
+    "elapsed_ms": 1597.825
+  },
+  {
+    "request_sha256": "37101ee5a6b88fc77133d78cb6c2ad169e815a93e3d412fe9b7417b4394ce181",
+    "question_id": "R170-h4",
+    "path": [
+      "R38:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.82,
+      "explanations": [
+        {
+          "edge_id": "R38:enter:E1",
+          "text": "该边以已观测的E1为起点，经supports_rule指向规则R38，符合问题所需的supports_rule关系；E1及R38相关观测(E74-E77)均在观测集中，路径语义合法，且作为进入复核链的起点具有继续搜索价值。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 808,
+      "completion_tokens": 92,
+      "total_tokens": 900,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 296
+    },
+    "elapsed_ms": 1438.037
+  },
+  {
+    "request_sha256": "9e56f7264a8377966fe52ecb61172a86da8a5076b82346e245c28168c29cdafa",
+    "question_id": "R170-h4",
+    "path": [
+      "R72:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R72:enter:E1",
+          "text": "该边以整机诊断案例支持显示器自检规则，属于supports_rule，语义合法；但显示器自检与“性能卡顿与资源瓶颈”主题关联较弱，且路径仅一条边、未触及has_check或cites_source，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 803,
+      "completion_tokens": 89,
+      "total_tokens": 892,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 291
+    },
+    "elapsed_ms": 1315.468
+  },
+  {
+    "request_sha256": "ca7c7a7c291599bf794be048ff5cf315274bc8a08c652d843a513225791d8ba2",
+    "question_id": "R170-h4",
+    "path": [
+      "R79:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R79:enter:E1",
+          "text": "该边以整机诊断案例支持登录后黑屏有光标规则，属于性能卡顿与资源瓶颈复核链的合法起点，但仅提供案例支撑，未直接指向知识来源，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 810,
+      "completion_tokens": 76,
+      "total_tokens": 886,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 298
+    },
+    "elapsed_ms": 1683.529
+  },
+  {
+    "request_sha256": "3fa2635adf6e01f96c68f609b284f390dd906a46dd02d5f5e5d5feb88bf60987",
+    "question_id": "R144-h4",
+    "path": [
+      "R42:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R42:enter:E1",
+          "text": "案例整机诊断事实E1成立，可作为支持规则R42的入口，但该边仅建立案例与BIOS规则的支持关系，未直接指向复核步骤或知识来源，对目标source类型仅提供间接线索，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 815,
+      "completion_tokens": 83,
+      "total_tokens": 898,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 815
+    },
+    "elapsed_ms": 1661.489
+  },
+  {
+    "request_sha256": "925e4df25751f9bfdd3c2359cee788c7f909a553c82ed4f9b19c44b5e46af5b2",
+    "question_id": "R144-h4",
+    "path": [
+      "R61:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.6,
+      "explanations": [
+        {
+          "edge_id": "R61:enter:E1",
+          "text": "该边以已确认的整机诊断案例E1支撑规则R61，属于supports_rule关系，语义合法；但仅一条边且未直接涉及散热风扇与热节流主题，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 815,
+      "completion_tokens": 78,
+      "total_tokens": 893,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 303
+    },
+    "elapsed_ms": 1247.777
+  },
+  {
+    "request_sha256": "135a15f0b5d485e0ae94a32ed0230860985b3e202b36199aedb651eff16f0f9f",
+    "question_id": "R144-h4",
+    "path": [
+      "R69:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R69:enter:E1",
+          "text": "该边以整机诊断案例支撑显示线接错规则，与散热风扇及热节流主题仅间接相关；虽满足E1、E150-E152条件且已复核，但对定位复核步骤的知识来源贡献有限，继续搜索价值中等偏低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 815,
+      "completion_tokens": 85,
+      "total_tokens": 900,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 303
+    },
+    "elapsed_ms": 1847.103
+  },
+  {
+    "request_sha256": "e7a646894cb276067da3f947e914fb91fc2807692913c43f3f0832d7c968f17a",
+    "question_id": "R144-h4",
+    "path": [
+      "R92:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R92:enter:E1",
+          "text": "该边以整机诊断案例支撑低负载风扇停转边界规则，与问题主题“散热风扇与热节流”相关；所需观测E1、E209、E210、E211均满足，路径语义合法。但该边仅建立案例到规则的支撑关系，尚未直接引出复核步骤或知识来源，对“引用哪些知识来源”的继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 818,
+      "completion_tokens": 112,
+      "total_tokens": 930,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 306
+    },
+    "elapsed_ms": 1683.52
+  },
+  {
+    "request_sha256": "10f7025718ef16087dd916b04b873e466460fb7d8dd46a081c5bf97507352d76",
+    "question_id": "R213-h4",
+    "path": [
+      "R32:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R32:enter:E1",
+          "text": "该边以“本案例为台式计算机整机诊断”支持“R32 CPU类机型诊断码”，属于规则支撑关系，语义合法；但问题聚焦扬声器耳机麦克风与音频（AUD）的复核步骤知识来源，而该边指向CPU类机型诊断码，与音频类别关联较弱，继续搜索价值有限。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 731,
+      "completion_tokens": 102,
+      "total_tokens": 833,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 731
+    },
+    "elapsed_ms": 1392.659
+  },
+  {
+    "request_sha256": "b0146d30a3497786d852d5bc65e02c4005d05396ea52805bacbeb8f58e306cf9",
+    "question_id": "R213-h4",
+    "path": [
+      "R45:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R45:enter:E1",
+          "text": "该边以“台式计算机整机诊断”支持“CPU装配异常”规则，属于supports_rule关系，语义上成立；但问题目标为“扬声器耳机麦克风与音频”类别的知识来源，该边指向CPU装配异常，与音频类别及目标source类型无直接关联，继续搜索价值较低。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 723,
+      "completion_tokens": 100,
+      "total_tokens": 823,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 211
+    },
+    "elapsed_ms": 1492.4
+  },
+  {
+    "request_sha256": "58f4bba28c89e5e435323d192aa4173aeca4b5fc80cd895f00c137b6751c86a7",
+    "question_id": "R213-h4",
+    "path": [
+      "R71:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.55,
+      "explanations": [
+        {
+          "edge_id": "R71:enter:E1",
+          "text": "该边以 supports_rule 连接案例诊断与转接器链路异常规则，符合 required_relations 中的 supports_rule；E1、E156、E157 均为真且条件满足，语义上为后续 concludes/has_check/cites_source 链提供合法起点，但仅一条边尚未直接到达 source 目标，继续搜索价值中等。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 726,
+      "completion_tokens": 106,
+      "total_tokens": 832,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 214
+    },
+    "elapsed_ms": 1525.461
+  },
+  {
+    "request_sha256": "bfbd9c823fd8cba942760ac0d6ad444f4e0ba35b21b9e09d7836f4294dfef8e7",
+    "question_id": "R213-h4",
+    "path": [
+      "R77:enter:E1"
+    ],
+    "requested_model": "deepseek-flash",
+    "live": true,
+    "status": "accepted",
+    "returned_model": "deepseek-flash",
+    "evaluation": {
+      "legal": true,
+      "score": 0.35,
+      "explanations": [
+        {
+          "edge_id": "R77:enter:E1",
+          "text": "该边以整机诊断事实支持多屏投影规则，与问题主题“扬声器耳机麦克风与音频”关联较弱，但关系类型supports_rule符合所需关系，且条件均满足，具备有限继续搜索价值。"
+        }
+      ],
+      "live": true,
+      "fallback": false
+    },
+    "usage": {
+      "prompt_tokens": 738,
+      "completion_tokens": 80,
+      "total_tokens": 818,
+      "prompt_tokens_details": {
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 226
+    },
+    "elapsed_ms": 1544.319
+  }
+]

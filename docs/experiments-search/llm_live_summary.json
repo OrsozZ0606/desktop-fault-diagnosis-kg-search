@@ -1,0 +1,176 @@
+{
+  "status": "verified_live_responses",
+  "generated_at_utc": "2026-11-11T06:51:00.987792+00:00",
+  "question_count": 18,
+  "budget": 80,
+  "seed": 42,
+  "max_calls_per_question": 4,
+  "sampling": "Test only; balanced 2/3/4-hop quotas; category round robin; include guarded rule chains. No answer-dependent selection.",
+  "questions": [
+    {
+      "id": "R212-h2",
+      "hops": 2,
+      "category": "AUD",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R41-h2",
+      "hops": 2,
+      "category": "CPU",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R170-h2",
+      "hops": 2,
+      "category": "PERF",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R144-h2",
+      "hops": 2,
+      "category": "THM",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R213-h2",
+      "hops": 2,
+      "category": "AUD",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R42-h2",
+      "hops": 2,
+      "category": "CPU",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R212-h3",
+      "hops": 3,
+      "category": "AUD",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R41-h3",
+      "hops": 3,
+      "category": "CPU",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R170-h3",
+      "hops": 3,
+      "category": "PERF",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R144-h3",
+      "hops": 3,
+      "category": "THM",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R213-h3",
+      "hops": 3,
+      "category": "AUD",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R42-h3",
+      "hops": 3,
+      "category": "CPU",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R176-chain-h4",
+      "hops": 4,
+      "category": "PERF",
+      "origin": "guarded_rule_chain"
+    },
+    {
+      "id": "R212-h4",
+      "hops": 4,
+      "category": "AUD",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R41-h4",
+      "hops": 4,
+      "category": "CPU",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R170-h4",
+      "hops": 4,
+      "category": "PERF",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R144-h4",
+      "hops": 4,
+      "category": "THM",
+      "origin": "rule_template"
+    },
+    {
+      "id": "R213-h4",
+      "hops": 4,
+      "category": "AUD",
+      "origin": "rule_template"
+    }
+  ],
+  "accepted_calls": 72,
+  "attempted_calls": 72,
+  "failed_calls": 0,
+  "questions_with_live_response": 18,
+  "models": [
+    "deepseek-flash"
+  ],
+  "usage": {
+    "input_tokens": 54622,
+    "output_tokens": 6537
+  },
+  "results": [
+    {
+      "split": "test_llm_paired",
+      "variant": "A*_manual",
+      "hops": "all",
+      "runs": 18,
+      "unique_questions": 18,
+      "accuracy": 1.0,
+      "mean_expanded": 24.444444444444443,
+      "mean_steps_success": 3,
+      "mean_redundancy_ratio": 0.959716502030248,
+      "mean_elapsed_ms": 5.840216666666667,
+      "mean_work": 25.444444444444443,
+      "accuracy_by_seed": {
+        "42": 1
+      }
+    },
+    {
+      "split": "test_llm_paired",
+      "variant": "A*_manual_LLM",
+      "hops": "all",
+      "runs": 18,
+      "unique_questions": 18,
+      "accuracy": 1.0,
+      "mean_expanded": 22.88888888888889,
+      "mean_steps_success": 3,
+      "mean_redundancy_ratio": 0.9556247089033292,
+      "mean_elapsed_ms": 6045.011783333333,
+      "mean_work": 23.88888888888889,
+      "accuracy_by_seed": {
+        "42": 1
+      }
+    }
+  ],
+  "differences": {
+    "accuracy": 0.0,
+    "expanded": -1.5555555555555536,
+    "redundancy_ratio": -0.0040917931269188745,
+    "elapsed_ms": 6039.171566666667
+  },
+  "limits": [
+    "Small template-generated test sample; not real hardware accuracy or broad LLM quality.",
+    "LLM calls are capped. Only accepted model evaluations affect search; fallback preserves baseline priority.",
+    "Per-node latency and token usage are observed, not a fixed price quote.",
+    "Valid JSON and edge IDs do not guarantee truthful natural-language explanations."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "entities": 1531,
+  "triples": 3640,
+  "questions": 816,
+  "splits": {
+    "validation": 140,
+    "train": 540,
+    "test": 136
+  },
+  "hops": {
+    "2": 268,
+    "3": 268,
+    "4": 280
+  },
+  "origins_by_split": {
+    "train": {
+      "rule_template": 537,
+      "guarded_rule_chain": 3
+    },
+    "validation": {
+      "rule_template": 132,
+      "guarded_rule_chain": 8
+    },
+    "test": {
+      "rule_template": 135,
+      "guarded_rule_chain": 1
+    }
+  },
+  "graph_sha256": "b3c9a2e278dcd1bcad6d925547a9645901aaabe6f0699529dca6fbfb8b303bdc",
+  "questions_sha256": "41528f06f7b3f4249d6438b3d6b5e03ec407cc3d620603c274ee458014f9c64b",
+  "split_policy": "Hold out entire category_code groups (14 train / 4 validation / 4 test), stratified to include guarded rule chains in both holdouts; graph is shared.",
+  "limits": [
+    "Questions are generated from classroom rules, not human-authored independent questions.",
+    "This is transductive evaluation, not unseen-graph generalization or real hardware diagnosis.",
+    "CSV provenance is distinguished from AI overlay; CSV review status does not mean hardware validation."
+  ]
+}

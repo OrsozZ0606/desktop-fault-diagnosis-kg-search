@@ -1,0 +1,1200 @@
+{
+  "llm_node_scores": {
+    "evaluated_nodes": 72,
+    "compatible_nodes": 8,
+    "incompatible_nodes": 64,
+    "legal_true_on_incompatible": 64,
+    "legal_false_on_compatible": 0,
+    "mean_score_compatible": 0.6725,
+    "mean_score_incompatible": 0.49203125,
+    "incompatible_score_at_least_0_5": 39,
+    "raw": {
+      "ece5": 0.40097222222222223,
+      "brier": 0.24145694444444446,
+      "auc": 0.84375
+    },
+    "platt_loo": {
+      "ece5": 0.03990410074886463,
+      "brier": 0.08242603312444556,
+      "parameters_full_fit": {
+        "a": 2.90723623684513,
+        "b": -3.0933417118568403
+      }
+    },
+    "symbolic_gate": {
+      "ece5": 0.03638888888888889,
+      "brier": 0.013147222222222223
+    },
+    "latency_ms": {
+      "mean": 1506.9383333333333,
+      "median": 1529.3609999999999
+    },
+    "notice": "The event being calibrated is query-compatible prefix, not natural-language truth; symbolic gating uses only graph constraints and never asks the model."
+  },
+  "path_value_classifier": {
+    "train": {
+      "samples": 3119,
+      "positives": 726,
+      "mean_probability": 0.3743063215992276,
+      "positive_rate": 0.23276691247194614,
+      "ece10": 0.19380896047242802,
+      "ece5": 0.19380896047242802,
+      "brier": 0.08007424728588175,
+      "auc": 1.0
+    },
+    "validation": {
+      "samples": 2902,
+      "positives": 654,
+      "mean_probability": 0.3778021418138961,
+      "positive_rate": 0.2253618194348725,
+      "ece10": 0.2028652275266215,
+      "ece5": 0.20286522752662148,
+      "brier": 0.08250394789225468,
+      "auc": 1.0
+    },
+    "test": {
+      "samples": 3094,
+      "positives": 707,
+      "mean_probability": 0.3697683694727326,
+      "positive_rate": 0.22850678733031674,
+      "ece10": 0.19251857517246485,
+      "ece5": 0.1925185751724648,
+      "brier": 0.08021712325125244,
+      "auc": 1.0
+    },
+    "separation": {
+      "positive_min": 0.8802262049533888,
+      "positive_mean": 0.887843609310487,
+      "negative_max": 0.7190826902762696,
+      "negative_mean": 0.2163208644181485,
+      "overlap": 0
+    },
+    "platt_on_validation": [
+      {
+        "calibration_samples": 20,
+        "positives_in_calibration": 5,
+        "parameters": {
+          "a": 26.66128041683336,
+          "b": -38.58647559931633
+        },
+        "test_ece10": 6.607603728823977e-08,
+        "test_ece5": 6.607603728823977e-08,
+        "test_brier": 4.147109193782709e-14,
+        "test_mean_probability": 0.22850677545776535
+      },
+      {
+        "calibration_samples": 40,
+        "positives_in_calibration": 9,
+        "parameters": {
+          "a": 29.32575387728615,
+          "b": -42.49396373876915
+        },
+        "test_ece10": 1.548717561356272e-08,
+        "test_ece5": 1.548717561356272e-08,
+        "test_brier": 2.4565980486999877e-15,
+        "test_mean_probability": 0.22850678438172412
+      },
+      {
+        "calibration_samples": 80,
+        "positives_in_calibration": 18,
+        "parameters": {
+          "a": 28.8985201922373,
+          "b": -42.040509978306176
+        },
+        "test_ece10": 2.046802109776379e-08,
+        "test_ece5": 2.046802109776379e-08,
+        "test_brier": 3.710505823867511e-15,
+        "test_mean_probability": 0.2285067801882107
+      }
+    ],
+    "reliability_bins": [
+      {
+        "confidence": 0.03311636519170304,
+        "accuracy": 0.0,
+        "count": 843
+      },
+      {
+        "confidence": 0.1435993260296267,
+        "accuracy": 0.0,
+        "count": 912
+      },
+      {
+        "confidence": 0.24358193075478043,
+        "accuracy": 0.0,
+        "count": 3
+      },
+      {
+        "confidence": 0.35071033988437594,
+        "accuracy": 0.0,
+        "count": 203
+      },
+      {
+        "confidence": 0.4234817750693407,
+        "accuracy": 0.0,
+        "count": 23
+      },
+      {
+        "confidence": 0.5815055042865058,
+        "accuracy": 0.0,
+        "count": 30
+      },
+      {
+        "confidence": 0.685729974031674,
+        "accuracy": 0.0,
+        "count": 278
+      },
+      {
+        "confidence": 0.7130010383758655,
+        "accuracy": 0.0,
+        "count": 95
+      },
+      {
+        "confidence": 0.8870566015993899,
+        "accuracy": 1.0,
+        "count": 668
+      },
+      {
+        "confidence": 0.9013236388236344,
+        "accuracy": 1.0,
+        "count": 39
+      }
+    ],
+    "platt_reliability_bins": [
+      {
+        "confidence": 3.51289454283353e-08,
+        "accuracy": 0.0,
+        "count": 2387
+      },
+      {
+        "confidence": 0.9999998294392268,
+        "accuracy": 1.0,
+        "count": 707
+      }
+    ],
+    "test_histogram": [
+      {
+        "center": 0.025,
+        "negative": 614,
+        "positive": 0
+      },
+      {
+        "center": 0.075,
+        "negative": 229,
+        "positive": 0
+      },
+      {
+        "center": 0.125,
+        "negative": 630,
+        "positive": 0
+      },
+      {
+        "center": 0.175,
+        "negative": 282,
+        "positive": 0
+      },
+      {
+        "center": 0.225,
+        "negative": 3,
+        "positive": 0
+      },
+      {
+        "center": 0.275,
+        "negative": 0,
+        "positive": 0
+      },
+      {
+        "center": 0.325,
+        "negative": 84,
+        "positive": 0
+      },
+      {
+        "center": 0.375,
+        "negative": 119,
+        "positive": 0
+      },
+      {
+        "center": 0.425,
+        "negative": 23,
+        "positive": 0
+      },
+      {
+        "center": 0.475,
+        "negative": 0,
+        "positive": 0
+      },
+      {
+        "center": 0.525,
+        "negative": 0,
+        "positive": 0
+      },
+      {
+        "center": 0.575,
+        "negative": 30,
+        "positive": 0
+      },
+      {
+        "center": 0.625,
+        "negative": 0,
+        "positive": 0
+      },
+      {
+        "center": 0.675,
+        "negative": 278,
+        "positive": 0
+      },
+      {
+        "center": 0.725,
+        "negative": 95,
+        "positive": 0
+      },
+      {
+        "center": 0.775,
+        "negative": 0,
+        "positive": 0
+      },
+      {
+        "center": 0.825,
+        "negative": 0,
+        "positive": 0
+      },
+      {
+        "center": 0.875,
+        "negative": 0,
+        "positive": 668
+      },
+      {
+        "center": 0.925,
+        "negative": 0,
+        "positive": 39
+      },
+      {
+        "center": 0.975,
+        "negative": 0,
+        "positive": 0
+      }
+    ],
+    "notice": "Path features are nearly linearly separable on this template benchmark (recall 1.0, no test overlap between classes), so Platt scaling saturates; the raw probability bias comes from class-balanced training weights."
+  },
+  "llm_nodes": [
+    {
+      "question_id": "R212-h2",
+      "path": [
+        "R26:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1432.385
+    },
+    {
+      "question_id": "R212-h2",
+      "path": [
+        "R87:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1422.141
+    },
+    {
+      "question_id": "R212-h2",
+      "path": [
+        "R89:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1433.832
+    },
+    {
+      "question_id": "R212-h2",
+      "path": [
+        "R96:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1637.912
+    },
+    {
+      "question_id": "R41-h2",
+      "path": [
+        "R41:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.72,
+      "elapsed_ms": 1518.182
+    },
+    {
+      "question_id": "R41-h2",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.82,
+      "elapsed_ms": 1284.794
+    },
+    {
+      "question_id": "R41-h2",
+      "path": [
+        "R79:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.7,
+      "elapsed_ms": 2088.91
+    },
+    {
+      "question_id": "R41-h2",
+      "path": [
+        "R91:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1255.479
+    },
+    {
+      "question_id": "R170-h2",
+      "path": [
+        "R36:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1463.062
+    },
+    {
+      "question_id": "R170-h2",
+      "path": [
+        "R38:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1616.164
+    },
+    {
+      "question_id": "R170-h2",
+      "path": [
+        "R72:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1387.818
+    },
+    {
+      "question_id": "R170-h2",
+      "path": [
+        "R79:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1736.195
+    },
+    {
+      "question_id": "R144-h2",
+      "path": [
+        "R42:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1210.397
+    },
+    {
+      "question_id": "R144-h2",
+      "path": [
+        "R61:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1419.891
+    },
+    {
+      "question_id": "R144-h2",
+      "path": [
+        "R69:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1461.769
+    },
+    {
+      "question_id": "R144-h2",
+      "path": [
+        "R92:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.72,
+      "elapsed_ms": 1823.406
+    },
+    {
+      "question_id": "R213-h2",
+      "path": [
+        "R32:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1101.525
+    },
+    {
+      "question_id": "R213-h2",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1227.644
+    },
+    {
+      "question_id": "R213-h2",
+      "path": [
+        "R71:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1593.234
+    },
+    {
+      "question_id": "R213-h2",
+      "path": [
+        "R77:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1472.834
+    },
+    {
+      "question_id": "R42-h2",
+      "path": [
+        "R42:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.82,
+      "elapsed_ms": 1440.29
+    },
+    {
+      "question_id": "R42-h2",
+      "path": [
+        "R94:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1432.145
+    },
+    {
+      "question_id": "R42-h2",
+      "path": [
+        "R109:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1635.036
+    },
+    {
+      "question_id": "R42-h2",
+      "path": [
+        "R125:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1538.579
+    },
+    {
+      "question_id": "R212-h3",
+      "path": [
+        "R26:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1712.993
+    },
+    {
+      "question_id": "R212-h3",
+      "path": [
+        "R87:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1533.261
+    },
+    {
+      "question_id": "R212-h3",
+      "path": [
+        "R89:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1553.21
+    },
+    {
+      "question_id": "R212-h3",
+      "path": [
+        "R96:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1386.146
+    },
+    {
+      "question_id": "R41-h3",
+      "path": [
+        "R41:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1643.399
+    },
+    {
+      "question_id": "R41-h3",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1122.83
+    },
+    {
+      "question_id": "R41-h3",
+      "path": [
+        "R79:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1229.386
+    },
+    {
+      "question_id": "R41-h3",
+      "path": [
+        "R91:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1581.749
+    },
+    {
+      "question_id": "R170-h3",
+      "path": [
+        "R36:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1279.697
+    },
+    {
+      "question_id": "R170-h3",
+      "path": [
+        "R38:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1651.327
+    },
+    {
+      "question_id": "R170-h3",
+      "path": [
+        "R72:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1480.931
+    },
+    {
+      "question_id": "R170-h3",
+      "path": [
+        "R79:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1832.122
+    },
+    {
+      "question_id": "R144-h3",
+      "path": [
+        "R42:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1725.165
+    },
+    {
+      "question_id": "R144-h3",
+      "path": [
+        "R61:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1300.794
+    },
+    {
+      "question_id": "R144-h3",
+      "path": [
+        "R69:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1371.886
+    },
+    {
+      "question_id": "R144-h3",
+      "path": [
+        "R92:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1816.32
+    },
+    {
+      "question_id": "R213-h3",
+      "path": [
+        "R32:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1651.016
+    },
+    {
+      "question_id": "R213-h3",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1600.88
+    },
+    {
+      "question_id": "R213-h3",
+      "path": [
+        "R71:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1398.434
+    },
+    {
+      "question_id": "R213-h3",
+      "path": [
+        "R77:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1535.923
+    },
+    {
+      "question_id": "R42-h3",
+      "path": [
+        "R42:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1308.592
+    },
+    {
+      "question_id": "R42-h3",
+      "path": [
+        "R94:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1571.236
+    },
+    {
+      "question_id": "R42-h3",
+      "path": [
+        "R109:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1607.611
+    },
+    {
+      "question_id": "R42-h3",
+      "path": [
+        "R125:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1650.722
+    },
+    {
+      "question_id": "R176-chain-h4",
+      "path": [
+        "R3:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1541.179
+    },
+    {
+      "question_id": "R176-chain-h4",
+      "path": [
+        "R33:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1648.198
+    },
+    {
+      "question_id": "R176-chain-h4",
+      "path": [
+        "R53:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1209.435
+    },
+    {
+      "question_id": "R176-chain-h4",
+      "path": [
+        "R96:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1640.809
+    },
+    {
+      "question_id": "R212-h4",
+      "path": [
+        "R26:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1952.694
+    },
+    {
+      "question_id": "R212-h4",
+      "path": [
+        "R87:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1590.052
+    },
+    {
+      "question_id": "R212-h4",
+      "path": [
+        "R89:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1133.01
+    },
+    {
+      "question_id": "R212-h4",
+      "path": [
+        "R96:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1498.005
+    },
+    {
+      "question_id": "R41-h4",
+      "path": [
+        "R41:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1214.815
+    },
+    {
+      "question_id": "R41-h4",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "compatible": true,
+      "reasons": [],
+      "model_legal": true,
+      "model_score": 0.72,
+      "elapsed_ms": 1312.277
+    },
+    {
+      "question_id": "R41-h4",
+      "path": [
+        "R79:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1611.014
+    },
+    {
+      "question_id": "R41-h4",
+      "path": [
+        "R91:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1539.231
+    },
+    {
+      "question_id": "R170-h4",
+      "path": [
+        "R36:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1597.825
+    },
+    {
+      "question_id": "R170-h4",
+      "path": [
+        "R38:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.82,
+      "elapsed_ms": 1438.037
+    },
+    {
+      "question_id": "R170-h4",
+      "path": [
+        "R72:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1315.468
+    },
+    {
+      "question_id": "R170-h4",
+      "path": [
+        "R79:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1683.529
+    },
+    {
+      "question_id": "R144-h4",
+      "path": [
+        "R42:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1661.489
+    },
+    {
+      "question_id": "R144-h4",
+      "path": [
+        "R61:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.6,
+      "elapsed_ms": 1247.777
+    },
+    {
+      "question_id": "R144-h4",
+      "path": [
+        "R69:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1847.103
+    },
+    {
+      "question_id": "R144-h4",
+      "path": [
+        "R92:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1683.52
+    },
+    {
+      "question_id": "R213-h4",
+      "path": [
+        "R32:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1392.659
+    },
+    {
+      "question_id": "R213-h4",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1492.4
+    },
+    {
+      "question_id": "R213-h4",
+      "path": [
+        "R71:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.55,
+      "elapsed_ms": 1525.461
+    },
+    {
+      "question_id": "R213-h4",
+      "path": [
+        "R77:enter:E1"
+      ],
+      "compatible": false,
+      "reasons": [
+        "category_plan"
+      ],
+      "model_legal": true,
+      "model_score": 0.35,
+      "elapsed_ms": 1544.319
+    }
+  ]
+}

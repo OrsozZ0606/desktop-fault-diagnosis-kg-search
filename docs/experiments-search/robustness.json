@@ -1,0 +1,458 @@
+{
+  "notice": "Synthetic fault injection. No live DeepSeek behavior is claimed.",
+  "cases": [
+    {
+      "name": "expansion_budget_1",
+      "question_id": "R41-h4",
+      "simulated_llm": false,
+      "correct": false,
+      "result": {
+        "algorithm": "astar",
+        "status": "budget_exhausted",
+        "answer": null,
+        "path": [],
+        "expanded": 1,
+        "generated": 2,
+        "steps": null,
+        "redundant": 0,
+        "redundancy_ratio": 0.0,
+        "work": 2,
+        "elapsed_ms": 0.4325,
+        "pruned": {
+          "unsatisfied_conditions": 268,
+          "category_mismatch": 13
+        },
+        "trace": [
+          {
+            "id": 0,
+            "parent": null,
+            "entity": "E1",
+            "depth": 0,
+            "edge": null,
+            "expanded": true,
+            "goal": false,
+            "score": 0.0,
+            "expansion_order": 1
+          },
+          {
+            "id": 1,
+            "parent": 0,
+            "entity": "rule:R41",
+            "edge": "R41:enter:E1",
+            "depth": 1,
+            "expanded": false,
+            "goal": false,
+            "score": 10.14556
+          },
+          {
+            "id": 2,
+            "parent": 0,
+            "entity": "rule:R45",
+            "edge": "R45:enter:E1",
+            "depth": 1,
+            "expanded": false,
+            "goal": false,
+            "score": 10.14556
+          }
+        ],
+        "llm": {}
+      },
+      "analysis": "单个根节点扩展不足以完成四跳证明；程序明确返回预算耗尽，不能编造答案。"
+    },
+    {
+      "name": "fabricated_answer_rejected",
+      "question_id": "R41-h4",
+      "simulated_llm": true,
+      "correct": true,
+      "result": {
+        "algorithm": "astar",
+        "status": "found",
+        "answer": "source:S02",
+        "path": [
+          "R41:enter:E1",
+          "R41:conclusion",
+          "R41:check",
+          "R41:source:S02"
+        ],
+        "expanded": 4,
+        "generated": 5,
+        "steps": 4,
+        "redundant": 0,
+        "redundancy_ratio": 0.0,
+        "work": 5,
+        "elapsed_ms": 0.7352,
+        "pruned": {
+          "unsatisfied_conditions": 268,
+          "category_mismatch": 13,
+          "relation_mismatch": 4
+        },
+        "trace": [
+          {
+            "id": 0,
+            "parent": null,
+            "entity": "E1",
+            "depth": 0,
+            "edge": null,
+            "expanded": true,
+            "goal": false,
+            "score": 0.0,
+            "expansion_order": 1,
+            "selected_path": true
+          },
+          {
+            "id": 1,
+            "parent": 0,
+            "entity": "rule:R41",
+            "edge": "R41:enter:E1",
+            "depth": 1,
+            "expanded": true,
+            "goal": false,
+            "score": 10.91385,
+            "expansion_order": 2,
+            "selected_path": true
+          },
+          {
+            "id": 2,
+            "parent": 0,
+            "entity": "rule:R45",
+            "edge": "R45:enter:E1",
+            "depth": 1,
+            "expanded": false,
+            "goal": false,
+            "score": 10.91385
+          },
+          {
+            "id": 3,
+            "parent": 1,
+            "entity": "F39",
+            "edge": "R41:conclusion",
+            "depth": 2,
+            "expanded": true,
+            "goal": false,
+            "score": 8.79409,
+            "expansion_order": 3,
+            "selected_path": true
+          },
+          {
+            "id": 4,
+            "parent": 3,
+            "entity": "check:R41",
+            "edge": "R41:check",
+            "depth": 3,
+            "expanded": true,
+            "goal": false,
+            "score": 6.59665,
+            "expansion_order": 4,
+            "selected_path": true
+          },
+          {
+            "id": 5,
+            "parent": 4,
+            "entity": "source:S02",
+            "edge": "R41:source:S02",
+            "depth": 4,
+            "expanded": false,
+            "goal": true,
+            "score": 4.23955,
+            "selected_path": true
+          }
+        ],
+        "llm": {
+          "calls": 4,
+          "successes": 0,
+          "errors": 4,
+          "cache_hits": 0,
+          "fallbacks": 5,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "live": false,
+          "verified_live_responses": false
+        }
+      },
+      "analysis": "注入含 answer 字段的虚构输出；严格结构校验拒绝并退回确定性评分。图谱无新增边。"
+    },
+    {
+      "name": "false_veto_as_advice",
+      "question_id": "R41-h4",
+      "simulated_llm": true,
+      "correct": true,
+      "result": {
+        "algorithm": "astar",
+        "status": "found",
+        "answer": "source:S02",
+        "path": [
+          "R41:enter:E1",
+          "R41:conclusion",
+          "R41:check",
+          "R41:source:S02"
+        ],
+        "expanded": 4,
+        "generated": 5,
+        "steps": 4,
+        "redundant": 0,
+        "redundancy_ratio": 0.0,
+        "work": 5,
+        "elapsed_ms": 0.4779,
+        "pruned": {
+          "unsatisfied_conditions": 268,
+          "category_mismatch": 13,
+          "relation_mismatch": 4
+        },
+        "trace": [
+          {
+            "id": 0,
+            "parent": null,
+            "entity": "E1",
+            "depth": 0,
+            "edge": null,
+            "expanded": true,
+            "goal": false,
+            "score": 0.0,
+            "expansion_order": 1,
+            "selected_path": true
+          },
+          {
+            "id": 1,
+            "parent": 0,
+            "entity": "rule:R41",
+            "edge": "R41:enter:E1",
+            "depth": 1,
+            "expanded": true,
+            "goal": false,
+            "score": 12.14556,
+            "expansion_order": 2,
+            "selected_path": true
+          },
+          {
+            "id": 2,
+            "parent": 0,
+            "entity": "rule:R45",
+            "edge": "R45:enter:E1",
+            "depth": 1,
+            "expanded": false,
+            "goal": false,
+            "score": 12.14556
+          },
+          {
+            "id": 3,
+            "parent": 1,
+            "entity": "F39",
+            "edge": "R41:conclusion",
+            "depth": 2,
+            "expanded": true,
+            "goal": false,
+            "score": 10.17644,
+            "expansion_order": 3,
+            "selected_path": true
+          },
+          {
+            "id": 4,
+            "parent": 3,
+            "entity": "check:R41",
+            "edge": "R41:check",
+            "depth": 3,
+            "expanded": true,
+            "goal": false,
+            "score": 8.20776,
+            "expansion_order": 4,
+            "selected_path": true
+          },
+          {
+            "id": 5,
+            "parent": 4,
+            "entity": "source:S02",
+            "edge": "R41:source:S02",
+            "depth": 4,
+            "expanded": false,
+            "goal": true,
+            "score": 4.23955,
+            "selected_path": true
+          }
+        ],
+        "llm": {
+          "calls": 4,
+          "successes": 4,
+          "errors": 0,
+          "cache_hits": 0,
+          "fallbacks": 1,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "live": false,
+          "verified_live_responses": false
+        }
+      },
+      "analysis": "注入错误的“不合法”意见。生产实现只降低优先级，不据此删除图谱分支。"
+    },
+    {
+      "name": "unsafe_hard_veto_ablation",
+      "question_id": "R41-h4",
+      "simulated_llm": true,
+      "correct": false,
+      "result": {
+        "algorithm": "astar",
+        "status": "no_path",
+        "answer": null,
+        "path": [],
+        "expanded": 1,
+        "generated": 0,
+        "steps": null,
+        "redundant": 0,
+        "redundancy_ratio": 0.0,
+        "work": 1,
+        "elapsed_ms": 0.0173,
+        "pruned": {},
+        "trace": [
+          {
+            "id": 0,
+            "parent": null,
+            "entity": "E1",
+            "depth": 0,
+            "edge": null,
+            "expanded": true,
+            "goal": false,
+            "score": 0.0,
+            "expansion_order": 1
+          }
+        ],
+        "llm": {}
+      },
+      "analysis": "反例：若无条件接受上述全部否决并删除所有动作，存在正确答案的同一问题就会失败；仅为受控故障注入。"
+    }
+  ],
+  "audits": [
+    {
+      "request_sha256": "598ccf56454822f429d92af3cd62165839ecf1a88168857697c5e37edd233377",
+      "question_id": "R41-h4",
+      "path": [
+        "R41:enter:E1"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "fallback",
+      "error_type": "ValueError",
+      "elapsed_ms": 0.033
+    },
+    {
+      "request_sha256": "ff57b37bbdbdba236f6bbeacdbc3fc2ecee5c201782f17625ffa456cda33e43b",
+      "question_id": "R41-h4",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "fallback",
+      "error_type": "ValueError",
+      "elapsed_ms": 0.015
+    },
+    {
+      "request_sha256": "c8e8cf757062c8b1488d26581f5087de94da051f0d710e81370d1c9acbb26381",
+      "question_id": "R41-h4",
+      "path": [
+        "R41:enter:E1",
+        "R41:conclusion"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "fallback",
+      "error_type": "ValueError",
+      "elapsed_ms": 0.012
+    },
+    {
+      "request_sha256": "36e19ba354889fd0dba3975629f7a79dc9730b44c66c4f8c258ab0569c9ce160",
+      "question_id": "R41-h4",
+      "path": [
+        "R41:enter:E1",
+        "R41:conclusion",
+        "R41:check"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "fallback",
+      "error_type": "ValueError",
+      "elapsed_ms": 0.007
+    },
+    {
+      "request_sha256": "598ccf56454822f429d92af3cd62165839ecf1a88168857697c5e37edd233377",
+      "question_id": "R41-h4",
+      "path": [
+        "R41:enter:E1"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "accepted",
+      "returned_model": "injected-false-veto",
+      "evaluation": {
+        "legal": false,
+        "score": 0.0,
+        "explanations": [],
+        "live": false
+      },
+      "usage": {},
+      "elapsed_ms": 0.015
+    },
+    {
+      "request_sha256": "ff57b37bbdbdba236f6bbeacdbc3fc2ecee5c201782f17625ffa456cda33e43b",
+      "question_id": "R41-h4",
+      "path": [
+        "R45:enter:E1"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "accepted",
+      "returned_model": "injected-false-veto",
+      "evaluation": {
+        "legal": false,
+        "score": 0.0,
+        "explanations": [],
+        "live": false
+      },
+      "usage": {},
+      "elapsed_ms": 0.009
+    },
+    {
+      "request_sha256": "c8e8cf757062c8b1488d26581f5087de94da051f0d710e81370d1c9acbb26381",
+      "question_id": "R41-h4",
+      "path": [
+        "R41:enter:E1",
+        "R41:conclusion"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "accepted",
+      "returned_model": "injected-false-veto",
+      "evaluation": {
+        "legal": false,
+        "score": 0.0,
+        "explanations": [],
+        "live": false
+      },
+      "usage": {},
+      "elapsed_ms": 0.007
+    },
+    {
+      "request_sha256": "36e19ba354889fd0dba3975629f7a79dc9730b44c66c4f8c258ab0569c9ce160",
+      "question_id": "R41-h4",
+      "path": [
+        "R41:enter:E1",
+        "R41:conclusion",
+        "R41:check"
+      ],
+      "requested_model": "deepseek-flash",
+      "live": false,
+      "status": "accepted",
+      "returned_model": "injected-false-veto",
+      "evaluation": {
+        "legal": false,
+        "score": 0.0,
+        "explanations": [],
+        "live": false
+      },
+      "usage": {},
+      "elapsed_ms": 0.006
+    }
+  ]
+}
