@@ -7,7 +7,7 @@ D-S 证据融合，并在由规则库派生的 **规则知识图谱（1 531 实�
 
 > 课程论文：**《规则知识图谱多跳推理中的语义引导搜索与置信校准——面向台式机故障诊断》**
 > 论文文件见 `docs/paper/`；演示视频脚本见 `docs/演示视频脚本.md`。
-> 代码仓库地址：https://gitee.com/chen-junzuo/ai
+> 代码仓库地址：https://github.com/OrsozZ0606/desktop-fault-diagnosis-kg-search（Gitee 镜像：https://gitee.com/chen-junzuo/ai）
 
 ## 版本进度
 
